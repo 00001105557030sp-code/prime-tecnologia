@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://00001105557030sp-code.github.io/prime-tecnologia/sitemap.xml
